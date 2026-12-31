@@ -2,7 +2,7 @@
 layout: default
 title: More Pages
 name_html: more.html
-description: More pages on the OmegaAOL website.
+description: 'A few more pages from the website of Sam Winters.'
 ---
 
 {% capture text %}

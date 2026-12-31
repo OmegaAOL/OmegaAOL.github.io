@@ -2,7 +2,7 @@
 layout: default
 title: About Me
 name_html: about.html
-description: 'The website of OmegaAOL: Wikipedia editing, Skymu, retro Windows software and more.'
+description: 'The website of Sam Winters (OmegaAOL), with Wikipedia editing, Skymu, retro Windows software and much more besides.'
 table1:
 - label: Languages and markup
   text: C#, HTML, CSS
@@ -15,23 +15,23 @@ table1:
 {% capture text %}
 # About Me
 
-I go by Sam, or OmegaAOL. I edit Wikipedia, write software, design interfaces and build websites.
+I'm Sam Winters, though you may know me as Omega, or OmegaAOL. I edit Wikipedia, write software, design interfaces and build websites.
 
-What ties most of it together is a soft spot for the way software used to look and behave. A program should be clear about what is clickable, should not waste your memory, and should not stop working just because your computer is a few years old.
+What ties most of this together is a soft spot for the way that software used to look and behave. In my view, a program should be clear about what is clickable, it should not waste your memory, and it certainly should not stop working just because your computer is a few years old.
 
 ### Wikipedia
 
-I have been an editor since 2020. I belong to the Guild of Copy Editors, review Good Article nominations, and brought [TI-84 Plus series](https://en.wikipedia.org/wiki/TI-84_Plus_series) to Good Article status. There is more on my [Wikipedia page](wikipedia.html).
+I have been an editor since 2020. I am a member of the Guild of Copy Editors, I review Good Article nominations, and I brought [TI-84 Plus series](https://en.wikipedia.org/wiki/TI-84_Plus_series) to Good Article status. You can read more about all of this on my [Wikipedia page](wikipedia.html).
 
 ### What I work on
 
-Most of my attention goes to [Skymu](https://www.skymu.app), which I co-founded. Alongside it I maintain smaller projects for Windows, and I have written themes for Firefox and patches for older Android apps.
+Most of my attention goes to [Skymu](https://www.skymu.app), which I co-founded. Alongside it, I maintain some smaller projects for Windows, and I have also written themes for Firefox and patches for older Android apps.
 
 ### How I like to build
 
-- **Native and lightweight.** camera101, for example, uses C# WinForms and DirectShow with no extra UI toolkit.
-- **Backwards compatible.** The Skymu website supports Internet Explorer 5.5, and this one is built for it too.
-- **Open.** Much of my code is public, so you can read it, build it and improve it.
+- **Native and lightweight.** camera101, for example, uses C# WinForms and DirectShow, with no extra UI toolkit whatsoever.
+- **Backwards compatible.** The Skymu website supports Internet Explorer 5.5, and this one is built to do so too.
+- **Open.** Much of my code is public, so you are free to read it, build it and improve it.
 
 ### Skills and tools
 
@@ -40,7 +40,7 @@ Most of my attention goes to [Skymu](https://www.skymu.app), which I co-founded.
 {% include box.html title="About me" %}
 
 {% capture text %}
-Some of my earlier work is still online. It includes DigIt, an open-source video website for homebrewed content, and Semschem, a mock-up website for a fictional chemistry company. My first Firefox 3 theme is kept as a historical archive; it does not reflect what I can do now, but people on old browsers may still find it handy.
+Some of my earlier work is still online. This includes DigIt, an open-source video website for homebrewed content, and Semschem, a mock-up website for a fictional chemistry company. My first Firefox 3 theme is also kept as a historical archive; it does not reflect what I can do now, but people on old browsers may still find it handy.
 
 [Browse all of my repositories](https://github.com/OmegaAOL?tab=repositories).
 {% endcapture %}

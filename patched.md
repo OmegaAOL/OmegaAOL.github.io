@@ -2,7 +2,7 @@
 layout: default
 title: Patched Apps
 name_html: patched.html
-description: Patched Android software from OmegaAOL.
+description: 'Patched Android software from Sam Winters (OmegaAOL).'
 parent: more.html
 parent_title: More Pages
 wide: true

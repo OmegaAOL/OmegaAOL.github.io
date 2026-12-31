@@ -2,7 +2,7 @@
 layout: default
 title: Blog
 name_html: blog.html
-description: The OmegaAOL blog.
+description: 'The blog of Sam Winters (OmegaAOL).'
 ---
 
 {% capture text %}
@@ -15,7 +15,7 @@ description: The OmegaAOL blog.
 
 {{ post.excerpt | strip_html | strip }}
 {% else %}
-No posts yet.
+I haven't posted anything yet, but keep your eyes peeled!
 {% endfor %}
 {% endcapture %}
 {% include box.html title="Blog" %}
