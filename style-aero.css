@@ -380,20 +380,20 @@ code { font-family: monospace; }
 
 /* ==== EXPERIMENT: Aero look, original fonts and tabs. Delete from this line down to go back. ==== */
 body { padding: 18px 0; background: #b9bcc8 linear-gradient(160deg, #e4e6ee, #a6a9b8) fixed; }
-#wrap { max-width: 1240px; border: 1px solid rgba(60, 60, 75, .45); border-radius: 10px; overflow: hidden;
+#wrap { max-width: 1240px; border: 1px solid rgba(60, 60, 75, .45); border-radius: 6px; overflow: hidden;
   box-shadow: 0 12px 40px rgba(20, 20, 35, .35); }
 .banner { background: linear-gradient(#ffffff, #eef0f6 48%, #dfe2ec 52%, #eceef5); }
 h2 { padding: 6px 12px; text-shadow: 0 1px 2px rgba(0, 0, 0, .45);
   background: linear-gradient(#d4546b, #ad2540 48%, #8f142e 52%, #a81f3a); }
 .nav { padding: 7px 10px 0; background: linear-gradient(#d4546b, #ad2540 48%, #8f142e 52%, #a81f3a); }
-.nav a, .nav strong { border-radius: 9px 9px 0 0; border: 1px solid rgba(60, 40, 55, .65); border-bottom: 0;
+.nav a, .nav strong { border-radius: 5px 5px 0 0; border: 1px solid rgba(60, 40, 55, .65); border-bottom: 0;
   box-shadow: inset 0 1px 0 #ffffff, inset 1px 0 0 rgba(255, 255, 255, .6), inset -1px 0 0 rgba(255, 255, 255, .6); }
 .nav a { color: #33343b;
   background: linear-gradient(rgba(255, 255, 255, .95), rgba(240, 242, 250, .85) 48%, rgba(205, 209, 224, .8) 52%, rgba(232, 235, 245, .88)); }
 .nav a:hover { color: #9e1b32; text-decoration: none;
   background: linear-gradient(#ffffff, #fbeef1 48%, #f1cfd6 52%, #fbe6ea); }
 .nav strong, .nav a.on { color: #8a1530; background: #ffffff; }
-.box { border-color: #c3c6d2; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(30, 30, 50, .1); }
+.box { border-color: #c3c6d2; border-radius: 4px; overflow: hidden; box-shadow: 0 2px 8px rgba(30, 30, 50, .1); }
 .in { padding: 12px 14px; }
 td.left, td.right { background: #f2f3f8; }
 h3 { border-bottom: 0; }
@@ -415,19 +415,4 @@ a:hover { color: #9e1b32; background: none; text-decoration: underline; }
     background: linear-gradient(rgba(96, 98, 114, .95), rgba(70, 72, 86, .92) 48%, rgba(40, 41, 52, .92) 52%, rgba(55, 56, 69, .95)); }
   .nav a:hover { color: #ff8296; background: linear-gradient(#6c6e80, #525465 48%, #2e2f3b 52%, #444555); }
   .nav strong, .nav a.on { color: #ff8296; background: #1c1d22; }
-}
-
-/* Aero type: light Open Sans, with Segoe UI as the fallback. */
-@font-face { font-family: "OS"; font-weight: 300; src: url(fonts/open-sans-300.woff2) format("woff2"); }
-@font-face { font-family: "OS"; font-weight: 400; src: url(fonts/open-sans-400.woff2) format("woff2"); }
-@font-face { font-family: "OS"; font-weight: 700; src: url(fonts/open-sans-700.woff2) format("woff2"); }
-body, h2, h3, .nav { font-family: "OS", "Segoe UI", Tahoma, Verdana, sans-serif; }
-h1, .sitename { font-family: "OS", "Segoe UI", Tahoma, sans-serif; font-weight: 300; }
-body { font-size: 90%; }
-h1 { font-size: 2.1em; }
-h2 { font-size: 1.05em; font-weight: 700; }
-.sitename { font-size: 3.2em; letter-spacing: -1px; }
-@media only screen and (max-width: 760px) {
-  .sitename { font-size: 2.1em; }
-  .nav a, .nav strong { padding: 3px 7px; }
 }
