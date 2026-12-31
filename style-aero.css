@@ -90,7 +90,7 @@ img {
   background: url(img/logo.png) no-repeat;
 }
 .logo {
-  background-image: linear-gradient(transparent, transparent), url(logo.svg);
+  background-image: linear-gradient(transparent, transparent), url(logo-aero.svg);
   background-size: 96px 93px;
 }
 .banner {
@@ -415,4 +415,19 @@ a:hover { color: #9e1b32; background: none; text-decoration: underline; }
     background: linear-gradient(rgba(96, 98, 114, .95), rgba(70, 72, 86, .92) 48%, rgba(40, 41, 52, .92) 52%, rgba(55, 56, 69, .95)); }
   .nav a:hover { color: #ff8296; background: linear-gradient(#6c6e80, #525465 48%, #2e2f3b 52%, #444555); }
   .nav strong, .nav a.on { color: #ff8296; background: #1c1d22; }
+}
+
+/* Aero type: light Open Sans, with Segoe UI as the fallback. */
+@font-face { font-family: "OS"; font-weight: 300; src: url(fonts/open-sans-300.woff2) format("woff2"); }
+@font-face { font-family: "OS"; font-weight: 400; src: url(fonts/open-sans-400.woff2) format("woff2"); }
+@font-face { font-family: "OS"; font-weight: 700; src: url(fonts/open-sans-700.woff2) format("woff2"); }
+body, h2, h3, .nav { font-family: "OS", "Segoe UI", Tahoma, Verdana, sans-serif; }
+h1, .sitename { font-family: "OS", "Segoe UI", Tahoma, sans-serif; font-weight: 300; }
+body { font-size: 90%; }
+h1 { font-size: 2.1em; }
+h2 { font-size: 1.05em; font-weight: 700; }
+.sitename { font-size: 3.2em; letter-spacing: -1px; }
+@media only screen and (max-width: 760px) {
+  .sitename { font-size: 2.1em; }
+  .nav a, .nav strong { padding: 3px 7px; }
 }

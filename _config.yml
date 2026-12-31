@@ -14,3 +14,6 @@ defaults:
       parent: blog.html
       parent_title: Blog
       permalink: /post-:year-:month-:day-:title.html
+
+# Site look: grimoire or aero. Restart "jekyll serve" after changing this.
+skin: aero

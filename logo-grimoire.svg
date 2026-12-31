@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="655 170 690 668" width="690" height="668">
+  <title>Alpha and Omega</title>
+  <defs>
+    <linearGradient id="brass" gradientUnits="userSpaceOnUse" x1="720" y1="200" x2="1250" y2="820">
+      <stop offset="0" stop-color="#fff0b8"/><stop offset=".3" stop-color="#d8ae52"/><stop offset=".55" stop-color="#8d6526"/><stop offset=".75" stop-color="#e2bd66"/><stop offset="1" stop-color="#9a7029"/>
+    </linearGradient>
+    <linearGradient id="hide" gradientUnits="userSpaceOnUse" x1="800" y1="200" x2="1200" y2="670">
+      <stop offset="0" stop-color="#c22a44"/><stop offset="1" stop-color="#76101f"/>
+    </linearGradient>
+    <!-- leather grain, lit from the top left, kept inside the letter -->
+    <filter id="grain" x="-5%" y="-5%" width="110%" height="110%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".07" numOctaves="4" result="n"/>
+      <feDiffuseLighting in="n" surfaceScale="5" lighting-color="#fff" result="l"><feDistantLight azimuth="225" elevation="55"/></feDiffuseLighting>
+      <feBlend in="SourceGraphic" in2="l" mode="multiply"/>
+      <feComposite in2="SourceGraphic" operator="in"/>
+    </filter>
+    <filter id="shadow" x="-10%" y="-10%" width="125%" height="125%">
+      <feDropShadow dx="9" dy="14" stdDeviation="10" flood-color="#100204" flood-opacity=".75"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadow)">
+    <g fill="url(#brass)" stroke="#4a3208" stroke-width="7" stroke-linejoin="round"><path d="M1000,200C835,200 707,320 707,481C707,595 742,664 853,720L750,718C735,710 730,695 730,682L693,679L710,798L955,798L955,701C860,665 800,580 800,451C800,345 885,257 989,253L1000,215Z"/><path d="M1000,200C1165,200 1293,320 1293,481C1293,595 1258,664 1155,720L1250,718C1265,710 1272,695 1272,678L1309,681L1292,798L1047,798L1047,701C1140,665 1205,580 1205,465C1205,345 1120,247 1011,243L1000,215Z"/></g>
+    <!-- gilt rim behind the alpha, then the leather on top -->
+    <g fill="#4a3208" stroke="#4a3208" stroke-width="30" stroke-linejoin="round"><path d="M1000,200L1176,598C1192,625 1215,640 1260,643L1257,667L1066,667L1065,647C1095,645 1105,627 1098,608L990,318L888,600C880,630 892,643 922,646L920,667L743,667L740,643C785,640 808,625 827,599Z"/><path d="M874,313C840,343 817,378 817,422C817,510 895,563 1000,563C1105,563 1183,510 1183,422C1183,378 1160,343 1126,313C1137,340 1142,365 1142,392C1142,455 1080,498 1000,498C920,498 858,455 858,392C858,365 863,340 874,313Z"/><path d="M1000,200L1026,259L974,259Z"/></g>
+    <g fill="url(#brass)" stroke="url(#brass)" stroke-width="18" stroke-linejoin="round"><path d="M1000,200L1176,598C1192,625 1215,640 1260,643L1257,667L1066,667L1065,647C1095,645 1105,627 1098,608L990,318L888,600C880,630 892,643 922,646L920,667L743,667L740,643C785,640 808,625 827,599Z"/><path d="M874,313C840,343 817,378 817,422C817,510 895,563 1000,563C1105,563 1183,510 1183,422C1183,378 1160,343 1126,313C1137,340 1142,365 1142,392C1142,455 1080,498 1000,498C920,498 858,455 858,392C858,365 863,340 874,313Z"/><path d="M1000,200L1026,259L974,259Z"/></g>
+    <g fill="url(#hide)" filter="url(#grain)"><path d="M1000,200L1176,598C1192,625 1215,640 1260,643L1257,667L1066,667L1065,647C1095,645 1105,627 1098,608L990,318L888,600C880,630 892,643 922,646L920,667L743,667L740,643C785,640 808,625 827,599Z"/><path d="M874,313C840,343 817,378 817,422C817,510 895,563 1000,563C1105,563 1183,510 1183,422C1183,378 1160,343 1126,313C1137,340 1142,365 1142,392C1142,455 1080,498 1000,498C920,498 858,455 858,392C858,365 863,340 874,313Z"/><path d="M1000,200L1026,259L974,259Z"/></g>
+  </g>
+</svg>
