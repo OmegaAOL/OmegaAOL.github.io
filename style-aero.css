@@ -265,7 +265,7 @@ table.facts th {
     word-wrap: break-word;
   }
 }
-@media only screen and (prefers-color-scheme: dark) {
+@media only screen {
   body {
     background: #0c0c0e;
     color: #d8d8de;
@@ -352,7 +352,7 @@ table.list th a {
     min-width: 600px;
   }
 }
-@media only screen and (prefers-color-scheme: dark) {
+@media only screen {
   .nav a.on {
     color: #ff8296;
     background: #1c1d22;
@@ -371,7 +371,7 @@ code { font-family: monospace; }
 .keytool #productKey { font-family: monospace; text-align: center; }
 .keytool .good { color: #1d6b2a; font-weight: bold; }
 .keytool .bad { color: #8a1530; font-weight: bold; }
-@media only screen and (prefers-color-scheme: dark) {
+@media only screen {
   .keytool { border-color: #43444f; }
   .keytool input { color: #d8d8de; background: #25262d; border: 1px solid #43444f; }
   .keytool .good { color: #7fd68d; }
@@ -403,7 +403,7 @@ a:hover { color: #9e1b32; background: none; text-decoration: underline; }
   body { padding: 0; }
   #wrap { border-radius: 0; }
 }
-@media only screen and (prefers-color-scheme: dark) {
+@media only screen {
   body { background: #101116 linear-gradient(160deg, #23242d, #0b0b0f) fixed; }
   .banner { background: linear-gradient(#3a3b46, #2d2e38 48%, #22232b 52%, #292a33); }
   .box { border-color: #3d3e49; }
