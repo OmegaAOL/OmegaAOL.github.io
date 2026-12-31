@@ -1,194 +1,365 @@
-
-html {
-  height: 100%;
-  width: 100%;
-  /*background: #e0e0e0 !important;*/
-  background: #191919 !important;
-}
-
-#homeHyperlinkDev{
-  color: #000000;
-}
-
+/* Light is the default. IE 5.5+ reads the plain rules and skips the rest. */
 @font-face {
-  font-family: semschem;
-  src: url(ROGFontsv1.6-Regular.ttf);
+  font-family: Cinzel;
+  font-weight: 400;
+  src: url(fonts/cinzel-latin-400-normal.woff2) format("woff2");
 }
-
-.header {
-  /*background: linear-gradient(0deg, rgba(194,194,194,1) 0%, rgba(255,255,255,1) 100%);*/
-  background: linear-gradient(0deg, rgba(0,0,0,1) 0%, rgba(52,52,52,1) 100%);
-  position: relative;
-  height: 57px;
-  top: -16px;
-  border-bottom-right-radius: 8px;
-  border-bottom-left-radius: 8px;
-  
-}
-
-.logo{
- position: relative !important;
- height: 133% !important;
- bottom: 45px !important;
-  left: 10px !important;
-}
-
-.engine{
-	 position: relative !important;
- height: 555px !important;
- bottom: 510px !important;
-   display: block;
-  margin-left: auto;
-  margin-right: auto;
-}
-.header-text{
-  color: #FFFFFF;
-  visibility: hidden;
-}
-
-#munnaOptionButton, #aboutButton, #otherButton, #testButton, #discord{
- background: rgb(0,81,163);
-background: linear-gradient(0deg, rgba(0,81,163,1) 0%, rgba(0,176,185,1) 100%); 
-color: #000 !important;
-border: none !important;
-height: 30px !important;
-border-radius: 4px;
-position: relative !important;
-left: 20px !important;
-bottom: 76px !important;
-width: 100px !important;
-font-family: Helvetica;
-font-size: 15px !important;
-font-weight: 700;
-transition: box-shadow 0.25s, linear-gradient 0.25s !important;
-}
-
-#aboutButton{
-  left: 35px !important;
-}
-
-#otherButton{
-  left: 50px !important;
-}
-
-#testButton{
-  left: 65px !important;
-}
-
-/*#discord{
-  left: 1022px !important;
-  bottom: 81.66px !important;
-  width: 150px !important;
-  background: linear-gradient(180deg, rgba(133,159,251,1) 0%, rgba(107,128,199,1) 100%); 
-}*/
-
-#aboutButton:hover, #munnaOptionButton:hover, #otherButton:hover, #testButton:hover{
-
-	box-shadow: 0px 0px 12px 0px #007986;
-background: linear-gradient(180deg, rgba(0,81,163,1) 0%, rgba(0,176,185,1) 100%); 
-}
-
-#discord:hover{
-background: linear-gradient(0deg, rgba(133,159,251,1) 0%, rgba(107,128,199,1) 100%);   
-}
-
-#munnaOptionButton:active, #aboutButton:active, #otherButton:active, #testButton:active{
-box-shadow: 0px 0px 12px 0px #007986;
-background: linear-gradient(0deg, rgba(0,81,163,1) 0%, rgba(0,176,185,1) 100%); 
-}
-
-#discord:active{
-box-shadow: 0px 0px 12px 0px #8080ff;
-background: linear-gradient(0deg, rgba(133,159,251,1) 0%, rgba(107,128,199,1) 100%);    
-}
-
-.title, .aqua, .disc{
-   background: rgb(0,93,186);
- background: rgb(0,93,186);
-background: linear-gradient(180deg, rgba(0,93,186,1) 0%, rgba(0,194,190,1) 100%);  
-    color: transparent;
-    -webkit-background-clip: text;
-    background-clip: text;
-  text-shadow: 0px 0px 100px #2f8fa2;
-  font-size: 90px;
-  text-align: center !important;
-  position: relative;
-  bottom: 40px;
-  left: 0px;
-  font-family: semschem;
-}
-
-.blurb, .discText{
-background: linear-gradient(180deg, rgba(0,93,186,1) 0%, rgba(0,194,190,1) 100%);  
-    color: transparent;
-    -webkit-background-clip: text;
-    background-clip: text;
-  position: relative;
-  
-  bottom: 100px;
-  text-align: center;
-  font-size: 27px;
-  
-  font-family: semschem;
-  
+@font-face {
+  font-family: Cinzel;
   font-weight: 700;
+  src: url(fonts/cinzel-latin-700-normal.woff2) format("woff2");
 }
-
-.hrefColor{
-	background: #a1a1a1;  
-    color: transparent;
-    -webkit-background-clip: text;
-    background-clip: text;
-	transition: text-shadow 0.25s, linear-gradient 0.25s !important;
-  position: relative;
-}
-
-.info1{
-	background: #a1a1a1;  
-    color: transparent;
-    -webkit-background-clip: text;
-    background-clip: text;
-  position: relative;
-  
-  right: 600px;
-  
+body {
+  margin: 0;
+  padding: 8px 0;
+  background: #9a9ca8;
+  color: #222222;
   text-align: center;
-  font-size: 27px;
-  
-  font-family: semschem;
-transition: text-shadow 0.25s, linear-gradient 0.25s !important;
-  font-weight: 700;
+  font-family: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+  font-size: 95%;
+  line-height: 1.55;
 }
-
-.info2{
-	background: #a1a1a1;  
-    color: transparent;
-    -webkit-background-clip: text;
-    background-clip: text;
-  position: relative;
-  
-  left: 600px;
-  bottom: 185px;
-  
+table {
+  font-size: 100%;
+}
+#wrap {
+  width: 98%;
+  margin: 0 auto;
+  text-align: left;
+  background: #ffffff;
+  border: 1px solid #55565f;
+}
+h1,
+h2,
+h3,
+.sitename,
+.nav {
+  font-family: Cinzel, "Palatino Linotype", Georgia, serif;
+  line-height: 1.25;
+}
+h1 {
+  font-size: 1.8em;
+  margin: 0 0 8px;
+  color: #8a1530;
+}
+h2 {
+  font-size: 1.15em;
+  margin: 0;
+  padding: 5px 10px;
+  color: #ffffff;
+  background: #96182f url(img/bar.png) repeat-x left center;
+}
+h3 {
+  font-size: 1.15em;
+  margin: 14px 0 4px;
+  color: #8a1530;
+  border-bottom: 1px solid #c9cad2;
+}
+p {
+  margin: 0 0 10px;
+}
+ul {
+  margin: 0 0 10px;
+  padding-left: 20px;
+}
+a {
+  color: #9e1b32;
+  text-decoration: underline;
+  -webkit-transition:
+    color 0.2s,
+    background-color 0.2s;
+  transition:
+    color 0.2s,
+    background-color 0.2s;
+}
+a:hover {
+  color: #ffffff;
+  background-color: #9e1b32;
+}
+a.plain:hover {
+  background-color: transparent;
+}
+img {
+  border: 0;
+}
+/* PNG first; browsers that understand the second rule also understand SVG. */
+.logo {
+  display: inline-block;
+  width: 96px;
+  height: 93px;
+  background: url(img/logo.png) no-repeat;
+}
+.logo {
+  background-image: linear-gradient(transparent, transparent), url(logo.svg);
+  background-size: 96px 93px;
+}
+.banner {
+  background: #e6e7eb url(img/head.png) repeat-x left top;
+  border-bottom: 1px solid #8d8f9c;
+}
+.banner td {
+  padding: 10px 14px;
+  vertical-align: middle;
+}
+.sitename {
+  font-size: 3em;
+  font-weight: bold;
+  color: #33343b;
+}
+.sitesub {
+  color: #55565f;
+}
+.nav {
+  background: #96182f url(img/bar.png) repeat-x left center;
+  padding: 7px 8px 0;
+}
+.nav a,
+.nav strong {
+  display: inline-block;
+  padding: 4px 18px;
+  margin-right: 3px;
+  font-weight: bold;
+  text-decoration: none;
+  border: 1px solid #55565f;
+  border-bottom: 0;
+}
+.nav a {
+  color: #33343b;
+  background: #e3e4ea url(img/tab.png) repeat-x left center;
+}
+.nav a:hover {
+  color: #9e1b32;
+}
+.nav strong {
+  color: #8a1530;
+  background: #ffffff;
+}
+.crumbs {
+  padding: 4px 12px;
+  background: #eeeff3;
+  border-bottom: 1px solid #c9cad2;
+  font-size: 0.9em;
+}
+table.layout {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+}
+table.layout td.left,
+table.layout td.main,
+table.layout td.right {
+  vertical-align: top;
+  padding: 10px;
+}
+td.left {
+  width: 180px;
+  background: #eeeff3;
+  border-right: 1px solid #c9cad2;
+}
+td.right {
+  width: 250px;
+  background: #eeeff3;
+  border-left: 1px solid #c9cad2;
+}
+.box {
+  border: 1px solid #8d8f9c;
+  background: #ffffff;
+  margin-bottom: 10px;
+}
+.in {
+  padding: 10px;
+}
+.side ul {
+  list-style: square;
+  margin: 0;
+  padding-left: 16px;
+}
+.shot {
+  width: 100%;
+  height: auto;
+  border: 1px solid #8d8f9c;
+}
+.dark-only {
+  display: none;
+}
+.cam {
+  max-width: 640px;
+}
+table.facts {
+  width: 100%;
+  border-collapse: collapse;
+}
+table.facts th,
+table.facts td {
+  border: 1px solid #c9cad2;
+  padding: 4px 6px;
+  text-align: left;
+  vertical-align: top;
+}
+table.facts th {
+  background: #eeeff3;
+}
+.foot {
+  clear: both;
+  border-top: 1px solid #8d8f9c;
+  background: #eeeff3;
+  padding: 10px;
   text-align: center;
-  font-size: 27px;
-  
-  font-family: semschem;
-transition: text-shadow 0.25s, linear-gradient 0.25s !important;
-  font-weight: 700;
+  font-size: 0.9em;
 }
 
-.info1:hover, .info2:hover, .hrefColor:hover{
-
-background: linear-gradient(180deg, rgba(0,138,166,1) 0%, rgba(0,232,227,1) 100%); 
-    color: transparent;
-    -webkit-background-clip: text;
-    background-clip: text;
-	 text-shadow: 0px 0px 30px #2f8fa24d;
-  
-  
+@media only screen and (max-width: 1000px) {
+  td.right {
+    width: 200px;
+  }
+  td.left {
+    width: 150px;
+  }
+}
+@media only screen and (max-width: 760px) {
+  body {
+    padding: 0;
+  }
+  #wrap {
+    width: auto;
+    border: 0;
+  }
+  .sitename {
+    font-size: 2em;
+  }
+  table.layout,
+  table.layout > tbody {
+    display: block;
+    width: auto;
+  }
+  table.layout > tbody > tr {
+    display: flex;
+    flex-direction: column;
+  }
+  table.layout td.left,
+  table.layout td.main,
+  table.layout td.right {
+    display: block;
+    width: auto;
+    border: 0;
+  }
+  .nav {
+    padding-left: 4px;
+    padding-right: 0;
+  }
+  .nav a,
+  .nav strong {
+    margin-top: 3px;
+  }
+  td.main {
+    order: -1;
+  }
+  .nav a,
+  .nav strong {
+    padding: 4px 4px;
+    margin-right: 0;
+    font-size: 0.82em;
+  }
+  table.facts th,
+  table.facts td {
+    word-wrap: break-word;
+  }
+}
+@media only screen and (prefers-color-scheme: dark) {
+  body {
+    background: #0c0c0e;
+    color: #d8d8de;
+  }
+  #wrap,
+  .box {
+    background: #1c1d22;
+    border-color: #4a4b56;
+  }
+  h1,
+  h3 {
+    color: #ff8296;
+  }
+  h3 {
+    border-color: #43444f;
+  }
+  a {
+    color: #ff8296;
+  }
+  a:hover {
+    color: #ffffff;
+  }
+  .banner {
+    background: #2a2b32 url(img/head-dark.png) repeat-x left top;
+    border-color: #4a4b56;
+  }
+  .sitename {
+    color: #f0f0f4;
+  }
+  .sitesub {
+    color: #b9bac4;
+  }
+  .nav a {
+    color: #e6e6ec;
+    background: #33343c url(img/tab-dark.png) repeat-x left center;
+  }
+  .nav a:hover {
+    color: #ff8296;
+  }
+  .nav strong {
+    color: #ff8296;
+    background: #1c1d22;
+  }
+  .crumbs,
+  td.left,
+  td.right,
+  .foot,
+  table.facts th {
+    background: #25262d;
+    border-color: #43444f;
+  }
+  table.facts td,
+  table.facts th,
+  .shot {
+    border-color: #43444f;
+  }
+  .light-only {
+    display: none;
+  }
+  .dark-only {
+    display: inline;
+  }
 }
 
-
-
-
+.nav a.on {
+  color: #8a1530;
+  background: #ffffff;
+}
+.scroll {
+  overflow-x: auto;
+}
+table.list th a {
+  display: block;
+}
+#tools input {
+  font: inherit;
+  padding: 3px 6px;
+  margin-bottom: 10px;
+  width: 16em;
+  max-width: 90%;
+}
+@media only screen and (max-width: 760px) {
+  table.list {
+    min-width: 600px;
+  }
+}
+@media only screen and (prefers-color-scheme: dark) {
+  .nav a.on {
+    color: #ff8296;
+    background: #1c1d22;
+  }
+  #tools input {
+    color: #d8d8de;
+    background: #25262d;
+    border: 1px solid #43444f;
+  }
+}

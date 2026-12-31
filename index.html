@@ -1,246 +1,266 @@
-<!DOCTYPE html>
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio</title>
-    <!-- Load Tailwind CSS --><script src="https://cdn.tailwindcss.com"></script>
-    <style>
-        /* Custom styles to enhance the skeuomorphic torn note effect */
-        
-        /* Font for the portfolio */
-        .font-garamond {
-            font-family: "Garamond", "Georgia", "Times New Roman", serif;
-        }
-
-        /* Base paper-like background with a subtle texture */
-        body {
-            background-color: #e8e0d3; /* Darker, slightly richer beige background */
-            background-image: 
-                linear-gradient(rgba(255,255,255,0.15) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(255,255,255,0.1) 1px, transparent 1px);
-            background-size: 20px 20px;
-            color: #4a4030; /* Warm brown text for paper effect */
-        }
-
-        /* General box shadow for lifted elements (more subtle for paper) */
-        .skeuo-shadow {
-            box-shadow: 
-                3px 3px 8px rgba(0, 0, 0, 0.1),
-                -3px -3px 8px rgba(255, 255, 255, 0.6);
-            transition: all 0.3s ease-in-out;
-        }
-
-        /* Inner shadow for 'pressed' elements / Inset links */
-        .skeuo-inset {
-            box-shadow: 
-                inset 2px 2px 5px rgba(0, 0, 0, 0.1), 
-                inset -2px -2px 5px rgba(255, 255, 255, 0.5);
-            transition: all 0.3s ease-in-out;
-        }
-        
-        /* Styling for a "torn paper" effect */
-        .torn-note {
-            position: relative;
-            /* Base paper color for the note (slightly deeper beige) */
-            background-color: #fcf6e8; 
-            border-radius: 4px; 
-            padding: 2rem;
-            /* Increased margin for spacing between boxes */
-            margin: 4rem 0; 
-            box-shadow: 
-                5px 5px 15px rgba(0, 0, 0, 0.15), 
-                -2px -2px 5px rgba(255, 255, 255, 0.7); 
-            z-index: 10;
-        }
-
-        /* Top torn edge: Jagged edge points DOWN (inwards) */
-        .torn-note::before {
-            content: '';
-            position: absolute;
-            top: -20px; /* Increased overlap for gap closure */
-            left: -2px; /* Increased width coverage */
-            right: -2px; /* Increased width coverage */
-            height: 35px; 
-            background-color: #f7f2ea; 
-            /* Jagged clip path: Peaks point down towards the content */
-            clip-path: polygon(0 50%, 5% 40%, 10% 60%, 15% 30%, 20% 70%, 25% 40%, 30% 60%, 35% 30%, 40% 70%, 45% 40%, 50% 60%, 55% 30%, 60% 70%, 65% 40%, 70% 60%, 75% 30%, 80% 70%, 85% 40%, 90% 60%, 95% 30%, 100% 50%, 100% 100%, 0 100%);
-            box-shadow: 
-                0 3px 5px rgba(0,0,0,0.1), /* Shadow cast downwards */
-                inset 0 -2px 3px rgba(0,0,0,0.05); /* Highlight on the top edge of the tear */
-            z-index: 5;
-        }
-
-        /* Bottom torn edge: Jagged edge points UP (outwards, 180deg flip) */
-        .torn-note::after {
-            content: '';
-            position: absolute;
-            bottom: -20px; /* Increased overlap for gap closure */
-            left: -2px; /* Increased width coverage */
-            right: -2px; /* Increased width coverage */
-            height: 35px;
-            background-color: #f7f2ea; 
-            /* Inverted jagged clip path: Peaks point up away from the content */
-            clip-path: polygon(0% 0%, 5% 30%, 10% 10%, 15% 40%, 20% 0%, 25% 30%, 30% 10%, 35% 40%, 40% 0%, 45% 30%, 50% 10%, 55% 40%, 60% 0%, 65% 30%, 70% 10%, 75% 40%, 80% 0%, 85% 30%, 90% 10%, 95% 40%, 100% 0%, 100% 100%, 0% 100%);
-            box-shadow: 
-                0 -3px 5px rgba(0,0,0,0.1), /* Shadow cast upwards from the bottom edge */
-                inset 0 2px 3px rgba(0,0,0,0.05); /* Highlight on the bottom edge of the tear */
-            z-index: 5;
-        }
-
-        /* Project specific torn note adjustment */
-        .project.torn-note {
-            padding-top: 3rem; 
-            padding-bottom: 3rem; 
-        }
-
-        /* Image Frame (like a Polaroid or a mounted photo) */
-        .skeuo-image-frame {
-            padding: 1rem;
-            background-color: #e0d8c0; 
-            border-radius: 8px;
-            box-shadow: 
-                inset 0 0 5px rgba(0,0,0,0.2), 
-                0 4px 8px rgba(0,0,0,0.15); 
-            transition: all 0.3s ease-in-out;
-        }
-        .skeuo-image-frame img {
-            border: 1px solid #c0b8a0; 
-            box-shadow: inset 0 0 3px rgba(0,0,0,0.1); 
-            border-radius: 4px;
-        }
-        
-        /* Adjustments for headings to fit the paper style */
-        h1, h2, h3 {
-            text-shadow: 1px 1px 0 rgba(255,255,255,0.7); 
-        }
-
-        /* --- GRADIENT BORDER STYLES --- */
-        /* Dark Brown at top (#5A3825) to Light Brown at bottom (#CFA47F) */
-        
-        .gradient-border-bottom {
-            position: relative;
-        }
-
-        .gradient-border-bottom::after {
-            content: '';
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            right: 0;
-            height: 4px;
-            /* Flipped vertical gradient: Dark top to Light bottom */
-            background: linear-gradient(to bottom, #5A3825, #CFA47F);
-            z-index: 5;
-        }
-
-        .gradient-border-top {
-            position: relative;
-        }
-
-        .gradient-border-top::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            height: 4px;
-            /* Flipped vertical gradient: Dark top to Light bottom */
-            background: linear-gradient(to bottom, #5A3825, #CFA47F);
-            z-index: 5;
-        }
-    </style>
-</head>
-<body class="font-garamond antialiased">
-
-    <!-- Header Section (Gradient Border Simulation) -->
-    <!-- Removed Tailwind border classes, added custom gradient-border class -->
-    <header class="p-8 text-center bg-gradient-to-br from-[#fcf9f2] to-[#f5f0e3] skeuo-shadow gradient-border-bottom transition duration-500">
-        <h1 class="text-5xl md:text-6xl font-extrabold text-[#5c3a21] drop-shadow-lg">OmegaAOL</h1>
-        <p class="italic text-xl mt-2 text-gray-700">Designer & Developer | Beautiful, functional software</p>
-    </header>
-
-    <!-- Navigation Bar (Inset links) --><nav class="bg-[#f2ead0] py-3 text-center border-b border-[#d4b483] transition duration-500">
-        <div class="max-w-4xl mx-auto flex justify-center space-x-6 md:space-x-12">
-            <!-- Navigation Links as Inset Links/Tabs - Updated: Square and larger text -->
-            <a href="#about" class="px-6 py-2 rounded-none text-xl font-bold text-[#5c3a21] skeuo-inset bg-[#fcf6e8] hover:bg-white transition-colors duration-200">About</a>
-            <a href="#projects" class="px-6 py-2 rounded-none text-xl font-bold text-[#5c3a21] skeuo-inset bg-[#fcf6e8] hover:bg-white transition-colors duration-200">Projects</a>
-            <a href="#contact" class="px-6 py-2 rounded-none text-xl font-bold text-[#5c3a21] skeuo-inset bg-[#fcf6e8] hover:bg-white transition-colors duration-200">Contact</a>
-        </div>
-    </nav>
-
-    <main class="max-w-4xl mx-auto p-4 md:p-8">
-        
-        <!-- About Section (Torn Note Style, now includes project intro text) --><section id="about" class="torn-note relative z-20">
-            <h2 class="text-3xl font-bold text-[#5c3a21] border-b border-[#d4b483] pb-2 mb-4">About Me</h2>
-            <p class="text-lg">
-                I craft software and graphics with an eye to elegance and detail. My interests span a variety of technologies and platforms, from Windows to Android to the Web. When you use my software, you
-                will observe a touch of refinement not commonly seen elsewhere.
-                <br><br>
-                Here are some selected projects from my portfolio.
-            </p>
-        </section>
-
-        <!-- Projects Section --><section id="projects" class="relative z-10">
-
-            <!-- Project 3: Skyaeris (Torn Note Style) --><div class="project torn-note relative z-20">
-                <h3 class="text-2xl font-semibold mb-4 text-[#5c3a21]">Skymu</h3>
-                
-                <!-- Skeuomorphic Image Frame --><div class="skeuo-image-frame mb-4">
-                    <img src="skymu.png" 
-                         alt="Skymu Main Window" 
-                         class="w-full h-auto rounded-lg">
-                </div>
-
-                <p class="text-gray-700">A collaborative recreation of the classic Skype from the ground-up, supporting multiple messaging protocols like Discord, Matrix, Whatsapp, and MSNP15. Website: https://skymu.app</p>
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="The website of OmegaAOL: Wikipedia editing, Skymu, retro Windows software and more."
+>
+    <title>OmegaAOL - Home</title>
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <link rel="icon" href="img/logo.png" type="image/png">
+    <link rel="icon" href="logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css" type="text/css">
+  </head>
+  <body>
+    <div id="wrap">
+      <div class="banner">
+        <table cellspacing="0" cellpadding="0">
+          <tr>
+            <td>
+              <a class="plain" href="index.html"
+                ><!--[if IE
+                  ]><img src="img/logo.gif" width="96" height="93" alt="Alpha and Omega logo"><!
+                [endif]--><!--[if !IE]><!--><span class="logo" title="Alpha and Omega logo"></span
+                ><!--<!
+              [endif]--></a>
+            </td>
+            <td>
+              <div class="sitename">OmegaAOL</div>
+              <div class="sitesub">Wikipedia, software and retro computing</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="nav">
+        <strong>Home</strong> <a href="wikipedia.html">Wikipedia</a>
+        <a href="about.html">About Me</a> <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a> <a href="more.html">More Pages</a>
+      </div>
+      <div class="crumbs">You are here: <a href="index.html">OmegaAOL</a> &raquo; Home</div>
+      <table class="layout" cellspacing="0">
+        <tr>
+          <td class="left">
+            <div class="box side">
+              <h2>Menu</h2>
+              <div class="in">
+                <ul>
+                  <li><a href="index.html">Home</a></li>
+                  <li><a href="wikipedia.html">Wikipedia</a></li>
+                  <li><a href="about.html">About Me</a></li>
+                  <li><a href="projects.html">Projects</a></li>
+                  <li><a href="contact.html">Contact</a></li>
+                </ul>
+              </div>
             </div>
-
-            <!-- Project 1: Cerulean for Bluesky (Torn Note Style) --><div class="project torn-note relative z-20">
-                <h3 class="text-2xl font-semibold mb-4 text-[#5c3a21]">Cerulean for Bluesky</h3>
-                
-                <!-- Skeuomorphic Image Frame --><div class="skeuo-image-frame mb-4">
-                    <img src="cerulean.png" 
-                         alt="Cerulean Client Screenshot" 
-                         class="w-full h-auto rounded-lg">
-                </div>
-                
-                <p class="text-gray-700">A desktop client for the social network Bluesky, concieved as a hobby project. Unlike other Bluesky clients, it supports tabbed browsing and detailed thread view while being lighter on resources than any other. Website: https://ceruleanweb.neocities.org</p>
+            <div class="box side">
+              <h2>More pages</h2>
+              <div class="in">
+                <ul>
+                  <li><a href="flirb.html">Flirb Clients</a></li>
+                  <li><a href="patched.html">Patched Apps</a></li>
+                </ul>
+              </div>
             </div>
-
-            <!-- Project 2: Diggbar (Torn Note Style) --><div class="project torn-note relative z-20">
-                <h3 class="text-2xl font-semibold mb-4 text-[#5c3a21]">Diggbar</h3>
-                
-                <!-- Skeuomorphic Image Frame --><div class="skeuo-image-frame mb-4">
-                    <img src="diggbar.png" 
-                         alt="Diggbar Interface Mockup" 
-                         class="w-full h-auto rounded-lg">
-                </div>
-                
-                <p class="text-gray-700">The new Digg Toolbar is the first, and so far, only third-party utility available for the new Digg platform. It displays a Digg post in a collapsible toolbar on top of its corresponding news article. It is superior in both design and functionality to the old toolbar.</p>
+            <div class="box side">
+              <h2>Wikipedia</h2>
+              <div class="in">
+                <ul>
+                  <li><a href="wikipedia.html#ti84">TI-84 Plus series</a></li>
+                  <li><a href="wikipedia.html#reviews">GA reviews</a></li>
+                  <li><a href="wikipedia.html#copyediting">Copyediting</a></li>
+                  <li><a href="wikipedia.html#artwork">Artwork</a></li>
+                  <li><a href="wikipedia.html#awards">Awards</a></li>
+                </ul>
+              </div>
             </div>
-            
-            
-
-        </section>
-
-        <!-- Contact Section (Torn Note Style) --><section id="contact" class="torn-note relative z-20">
-            <h2 class="text-3xl font-bold text-[#5c3a21] border-b border-[#d4b483] pb-2 mb-4">Contact</h2>
-            <p class="text-lg">
-                Email: 
-                <span class="font-mono text-gray-800 bg-gray-200 p-2 rounded-lg inline-block text-sm border border-gray-300 skeuo-inset">hackersword666@gmail.com</span>
-            </p>
-        </section>
-
-    </main>
-
-    <!-- Footer (Gradient Border Simulation) -->
-    <!-- Removed Tailwind border classes, added custom gradient-border class -->
-    <footer class="bg-gradient-to-t from-[#f2ead0] to-[#fcf9f2] text-center p-5 text-sm text-gray-600 skeuo-inset gradient-border-top">
-        &copy; 2025 OmegaAOL. All Rights Reserved.
-    </footer>
-
-</body>
+            <div class="box side">
+              <h2>My projects</h2>
+              <div class="in">
+                <ul>
+                  <li><a href="projects.html#skymu">Skymu</a></li>
+                  <li><a href="projects.html#aeromu">Aeromu</a></li>
+                  <li><a href="projects.html#camera101">camera101</a></li>
+                  <li><a href="projects.html#openssl">OpenSSL for 98</a></li>
+                  <li><a href="projects.html#firefox">Firefox 3 Theme</a></li>
+                  <li><a href="projects.html#android">Android patches</a></li>
+                </ul>
+              </div>
+            </div>
+            <div class="box side">
+              <h2>Elsewhere</h2>
+              <div class="in">
+                <ul>
+                  <li><a href="https://github.com/OmegaAOL">GitHub</a></li>
+                  <li><a href="https://www.skymu.app">skymu.app</a></li>
+                  <li><a href="https://en.wikipedia.org/wiki/User:OmegaAOL">Wikipedia</a></li>
+                  <li><a href="https://www.reddit.com/r/skymu">r/skymu</a></li>
+                  <li><a href="https://discord.com/invite/kKpeKrzWbr">Skymu Discord</a></li>
+                </ul>
+              </div>
+            </div>
+          </td>
+          <td class="main">
+            <div class="box">
+              <h2>Welcome</h2>
+              <div class="in">
+                <h1>Welcome to my website!</h1>
+                <p>
+                  Hello, and thanks for stopping by. I'm Omega, also known as OmegaAOL. This is
+                  where I keep information about what I work on: a good deal of Wikipedia editing, a
+                  messaging client, a few Windows programs and some browser theming.
+                </p>
+                <p>
+                  Much of what I do has something to do with older software. I enjoy the interfaces
+                  of the XP, Vista and Windows 7 years, with their gloss, gradients and obvious
+                  buttons, and I like getting modern services to work inside them. Where I can, I
+                  try to keep old machines useful too.
+                </p>
+                <p>
+                  Use the tabs above or the menu on the left to look around. The
+                  <a href="wikipedia.html">Wikipedia</a> page covers my editing, the
+                  <a href="projects.html">Projects</a> page has the details and download links, and
+                  <a href="about.html">About Me</a> says more about what I do.
+                </p>
+              </div>
+            </div>
+            <div class="box">
+              <h2>Featured: Wikipedia</h2>
+              <div class="in">
+                <p>
+                  I have been editing Wikipedia since 2020, with more than 2,300 edits. I copyedit,
+                  write and source articles, review Good Article nominations and draw graphics.
+                </p>
+                <ul>
+                  <li>
+                    <b
+                      ><a href="https://en.wikipedia.org/wiki/TI-84_Plus_series"
+                        >TI-84 Plus series</a
+                      ></b
+                    >: I wrote around 90% of it and got it to Good Article status.
+                  </li>
+                  <li><b>Reviews</b>: from underwater diving to a town in North Dakota.</li>
+                  <li><b>Guild of Copy Editors</b>: member since November 2025.</li>
+                </ul>
+                <p>
+                  <b><a href="wikipedia.html">More about my Wikipedia work &raquo;</a></b>
+                </p>
+              </div>
+            </div>
+            <div class="box">
+              <h2>Featured project: Skymu</h2>
+              <div class="in">
+                <p>
+                  <a href="https://www.skymu.app">Skymu</a> is an open-source messaging client
+                  styled after classic Skype. It is the biggest thing I work on, and I am one of its
+                  three founders, along with W.O.L.F and PatrickTBP.
+                </p>
+                <p>
+                  Instead of being tied to one network, Skymu uses plugins. It currently supports:
+                </p>
+                <ul>
+                  <li>Discord</li>
+                  <li>Matrix</li>
+                  <li>Tox</li>
+                  <li>MSNP11</li>
+                  <li>Chat Completions</li>
+                </ul>
+                <p>
+                  It also has voice and video calls, server and channel browsing, multiple accounts,
+                  notifications, localization, Skype-era themes and a Skype-compatible SQLite
+                  database.
+                </p>
+                <p>
+                  My share of the work includes the base application, the Skype 4, 5 and 6
+                  interfaces, the Yggdrasil plugin API, the website, the wiki and the subreddit. If
+                  you would like to help, a pull request is always welcome.
+                </p>
+              </div>
+            </div>
+            <div class="box">
+              <h2>Other things to see</h2>
+              <div class="in">
+                <h3><a href="projects.html#aeromu">Aeromu</a></h3>
+                <p>
+                  A fork of Aerochat that looks like Windows Live Messenger 2009 and runs on Skymu's
+                  plugin backend. It is in alpha and still very buggy.
+                </p>
+                <h3><a href="projects.html#camera101">camera101</a></h3>
+                <p>
+                  A small program that takes pictures with your webcam, and nothing more. Runs on
+                  Windows XP through 11.
+                </p>
+                <h3><a href="projects.html#openssl">OpenSSL for Windows 98</a></h3>
+                <p>
+                  Builds of OpenSSL that run on an unmodified Windows 98 machine, for anyone who
+                  needs HTTPS on one.
+                </p>
+              </div>
+            </div>
+          </td>
+          <td class="right">
+            <div class="box">
+              <h2>On Wikipedia</h2>
+              <div class="in">
+                <p><b>TI-84 Plus series</b><br>A Good Article that I rewrote and nominated.</p>
+                <p>Member of the Guild of Copy Editors.</p>
+                <p>
+                  <b><a href="wikipedia.html">Read more &raquo;</a></b>
+                </p>
+              </div>
+            </div>
+            <div class="box">
+              <h2>Skymu</h2>
+              <div class="in">
+                <a class="plain" href="img/skymu-light.jpg"
+                  ><img
+                    class="shot light-only"
+                    src="img/skymu-light.jpg"
+                    alt="Skymu placing a call, light theme"></a
+                ><img
+                  class="shot dark-only"
+                  src="img/skymu-dark.jpg"
+                  alt="Skymu placing a call, dark theme"
+>
+                <p>A classic Skype styled messenger.</p>
+                <p>
+                  <b><a href="https://www.skymu.app">Visit skymu.app &raquo;</a></b>
+                </p>
+              </div>
+            </div>
+            <div class="box">
+              <h2>At a glance</h2>
+              <div class="in">
+                <table class="facts" cellspacing="0">
+                  <tr>
+                    <th>Handle</th>
+                    <td>OmegaAOL</td>
+                  </tr>
+                  <tr>
+                    <th>Wikipedia</th>
+                    <td>Editor since 2020, 2,300+ edits</td>
+                  </tr>
+                  <tr>
+                    <th>Main project</th>
+                    <td>Skymu</td>
+                  </tr>
+                  <tr>
+                    <th>Code</th>
+                    <td><a href="https://github.com/OmegaAOL">GitHub</a></td>
+                  </tr>
+                </table>
+              </div>
+            </div>
+          </td>
+        </tr>
+      </table>
+      <div class="foot">
+        <a href="index.html">Home</a> | <a href="wikipedia.html">Wikipedia</a> |
+        <a href="about.html">About Me</a> | <a href="projects.html">Projects</a> |
+        <a href="contact.html">Contact</a> | <a href="more.html">More Pages</a><br>OmegaAOL
+        &middot; Written in HTML 4.01 &middot; Built for Internet Explorer 5.5 and up
+      </div>
+    </div>
+  </body>
 </html>
-
-
-
