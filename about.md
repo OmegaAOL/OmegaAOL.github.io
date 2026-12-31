@@ -15,7 +15,7 @@ table1:
 {% capture text %}
 # About Me
 
-I go by Omega, or OmegaAOL. I edit Wikipedia, write software, design interfaces and build websites.
+I go by Sam, or OmegaAOL. I edit Wikipedia, write software, design interfaces and build websites.
 
 What ties most of it together is a soft spot for the way software used to look and behave. A program should be clear about what is clickable, should not waste your memory, and should not stop working just because your computer is a few years old.
 

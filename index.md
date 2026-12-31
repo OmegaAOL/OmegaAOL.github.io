@@ -8,7 +8,7 @@ description: 'The website of OmegaAOL: Wikipedia editing, Skymu, retro Windows s
 {% capture text %}
 # Welcome to my website!
 
-Hello, and thanks for stopping by. I'm Omega, also known as OmegaAOL. This is where I keep information about what I work on: a good deal of Wikipedia editing, a messaging client, a few Windows programs and some browser theming.
+Hello, and thanks for stopping by. I'm Sam, also known as OmegaAOL. This is where I keep information about what I work on: a good deal of Wikipedia editing, a messaging client, a few Windows programs and some browser theming.
 
 Much of what I do has something to do with older software. I enjoy the interfaces of the XP, Vista and Windows 7 years, with their gloss, gradients and obvious buttons, and I like getting modern services to work inside them. Where I can, I try to keep old machines useful too.
 
