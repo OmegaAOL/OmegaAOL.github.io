@@ -1,0 +1,30 @@
+- name: 8sms (Fork of Jellybean AOSP Messaging app; set as default SMS app after installing)
+  platform: Android 4.1+
+  url: patched/8Sms3.apk
+  source: Directly from this repository
+  year: 2013
+  patched_by: OmegaAOL
+- name: BaconReader
+  platform: Android 2.3+
+  url: patched/bacon.apk
+  source: Directly from this repository
+  year: 2013
+  patched_by: OmegaAOL
+- name: Google Translate
+  platform: Android 1.5+
+  url: patched/google-translate-patched.apk
+  source: Directly from this repository
+  year: 2012
+  patched_by: OmegaAOL
+- name: Google Translate (Holo-themed)
+  platform: Android 2.3+
+  url: patched/translate13patched.apk
+  source: Directly from this repository
+  year: 2013
+  patched_by: OmegaAOL
+- name: SeanMaps (Google Maps 2013, can be installed on phones that already have a newer version of Google Maps)
+  platform: Android 2+
+  url: patched/org.omegaaol.SeanMaps.apk
+  source: Directly from this repository
+  year: 2012
+  patched_by: OmegaAOL

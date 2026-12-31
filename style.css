@@ -363,3 +363,17 @@ table.list th a {
     border: 1px solid #43444f;
   }
 }
+
+img.strip { display: block; width: 100%; height: auto; margin-bottom: 10px; }
+code { font-family: monospace; }
+.keytool { text-align: center; border: 1px solid #c9cad2; padding: 4px 10px; }
+.keytool input { font: inherit; padding: 3px 8px; margin: 2px; max-width: 95%; }
+.keytool #productKey { font-family: monospace; text-align: center; }
+.keytool .good { color: #1d6b2a; font-weight: bold; }
+.keytool .bad { color: #8a1530; font-weight: bold; }
+@media only screen and (prefers-color-scheme: dark) {
+  .keytool { border-color: #43444f; }
+  .keytool input { color: #d8d8de; background: #25262d; border: 1px solid #43444f; }
+  .keytool .good { color: #7fd68d; }
+  .keytool .bad { color: #ff8296; }
+}

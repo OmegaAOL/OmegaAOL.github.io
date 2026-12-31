@@ -1,0 +1,174 @@
+- name: Carbon 1.1.5.1
+  platform: Android
+  url: https://www.mediafire.com/file/eqtivbrrratphl6/Carbon_for_Twitter_v1.1.5.1_%2528Patched_for_Flirb%2529.apk/file
+  source: From Mediafire
+  notes: Android 14 and above require installation via "adb install --bypass-low-target-sdk-block"
+  patched_by: user96_is_online
+- name: Carbon 2.7
+  platform: Android
+  url: https://www.mediafire.com/file/04ig39buy0m1cuo/Carbon_for_Twitter_v2.7_%2528Patched_for_Flirb%2529.apk/file
+  source: From Mediafire
+  notes: Android 14 and above require installation via "adb install --bypass-low-target-sdk-block"
+  patched_by: user96_is_online
+- name: Echofon 2.6
+  platform: Android
+  url: https://www.mediafire.com/file/4pquejuqs365ysr/Echofon_v2.6.0.0_%2528Patched_for_Flirb%2529.apk/file
+  source: From Mediafire
+  notes: Android 14 and above require installation via "adb install --bypass-low-target-sdk-block"
+  patched_by: user96_is_online
+- name: Falcon Pro 2.1.3.2
+  platform: Android 2.2 "Froyo" and above
+  url: https://mega.nz/file/aUlU0KxT#L5oYdRkZoE1kOrbZRt28iiDqPp6n0nNzf5tiCK-vEYg
+  source: From MEGA
+  notes: Patched for widescreen. Android 14 and above require installation via "adb install --bypass-low-target-sdk-block"
+  patched_by: OmegaAOL
+- name: Fenice
+  platform: Windows Phone
+  url: https://store.live.net.co/app/335
+  source: From the unofficial Windows Live Store
+  notes: ''
+  patched_by: ''
+- name: Flamingo 1.11.0.4
+  platform: Android
+  url: https://www.mediafire.com/file/bjuv9k28gvwlng5/Flamingo_for_Twitter_v1.11.0.4_%2528Patched_for_Flirb%2529.apk/file
+  source: From Mediafire
+  notes: Android 14 and above require installation via "adb install --bypass-low-target-sdk-block"
+  patched_by: user96_is_online
+- name: Flirb beta 1.0.6
+  platform: Android arm64
+  url: https://cdn.discordapp.com/attachments/1429522681287409855/1447364706343059477/app-release.apk?ex=695e3f2c&is=695cedac&hm=d347883a8d1a1975b4986318119537680bea4bfae07aa5f5228cde12b84a6f8d&
+  source: From Discord
+  notes: Official client.
+  patched_by: Alex
+- name: Flirb J2ME
+  platform: Java-compatible mobile phones
+  url: http://gjhkyio.0hi.me/Flirb.jar
+  source: From gjhkyio.0hi.me
+  notes: ''
+  patched_by: gjhkyio
+- name: Multiple clients
+  platform: Android
+  url: https://www.mediafire.com/folder/9oz9bpuapgn9e/Patched_Twitter_Clients_(Flirb)
+  source: From Mediafire
+  notes: Android 14 and above require installation via "adb install --bypass-low-target-sdk-block"
+  patched_by: user96_is_online
+- name: Seesmic 1.8.15
+  platform: Android
+  url: https://www.mediafire.com/file/4nuxcrmlggllxh1/Seesmic_v1.8.15_%2528Patched_for_Flirb%2529.apk/file
+  source: From Mediafire
+  notes: Android 14 and above require installation via "adb install --bypass-low-target-sdk-block"
+  patched_by: user96_is_online
+- name: Simple Twitter Client
+  platform: Windows UWP 8.1 and above
+  url: http://retiled.marmak.net.pl/releases/Apptravaganza!/Simple%20Twitter%20Client%20(Flirb)/
+  source: From marmak.net.pl
+  notes: ''
+  patched_by: migbrunluz
+- name: Tweet@rama
+  platform: Windows UWP 10 and above
+  url: http://retiled.marmak.net.pl/releases/Apptravaganza!/Tweet@Rama%20(Flirb)/
+  source: From marmak.net.pl
+  notes: ''
+  patched_by: migbrunluz
+- name: Tweetbot
+  platform: iOS 4.1 - 9.3.5
+  url: https://mega.nz/file/mFEwVYiK#y8IazvZn4uKH8obI0-w-dFsP03SvhhMFgUEmsLlTic0
+  source: From MEGA
+  notes: ''
+  patched_by: ''
+- name: TweetCaster 9.4.7
+  platform: Android
+  url: https://www.mediafire.com/file/kvmmynmg3s4tm6c/TweetCaster_v9.4.7_%2528Patched_for_Flirb%2529.apk/file
+  source: From Mediafire
+  notes: Android 14 and above require installation via "adb install --bypass-low-target-sdk-block"
+  patched_by: user96_is_online
+- name: TweetDeck
+  platform: Windows XP and above
+  url: https://omegaaol.github.io/FlirbDeck0382.zip
+  source: Directly from this repository
+  notes: ''
+  patched_by: OmegaAOL
+- name: Tweetium
+  platform: Windows UWP 8.1 and above
+  url: http://retiled.marmak.net.pl/releases/Apptravaganza!/Tweetium%20(Flirb)/
+  source: From marmak.net.pl
+  notes: ''
+  patched_by: migbrunluz
+- name: Twidroyd Pro 4.1.0
+  platform: Android
+  url: https://www.mediafire.com/file/rlzgnixyzj3sh22/Twidroyd_PRO_v4.1.0_%2528Patched_for_Flirb%2529.apk/file
+  source: From Mediafire
+  notes: Android 14 and above require installation via "adb install --bypass-low-target-sdk-block"
+  patched_by: user96_is_online
+- name: Twitter
+  platform: Windows Phone 8
+  url: https://mega.nz/file/aQsXSAja#JvwDi491zP2B8Z7WawDvpNJRrBsqS7Tt4DCjfNzyBdY
+  source: From MEGA
+  notes: ''
+  patched_by: ''
+- name: Twitter 3.2a
+  platform: iOS 2- 9.3.5
+  url: https://mega.nz/file/nN8yHbDR#N6_8DACQU5UfXXuVtWfxY0k_80CIfiDZCAkL4dvrRoM
+  source: From MEGA
+  notes: ''
+  patched_by: yeah69
+- name: Twitter 3.5.0
+  platform: Android 2.1 "Eclair" and above
+  url: https://mega.nz/file/vIVXCSgb#Z6vbTNdCAEf-vfBFn_djZceFz91j343UtWWo8hNQ5pQ
+  source: From MEGA
+  notes: Patched for widescreen. Android 14 and above require installation via "adb install --bypass-low-target-sdk-block"
+  patched_by: ''
+- name: Twitter 3.5.0 (HTTP-only)
+  platform: Android 2.1 "Eclair" and above
+  url: https://mega.nz/file/rVc0DSoT#wep1O6j_txBEzAPpIqx0YkaJmGw-pDLfLhMhY8eTCG0
+  source: From MEGA
+  notes: Only use if the standard download does not connect to Flirb on your device. Avoid using this version on public networks.
+  patched_by: ''
+- name: Twitter 4.1.1
+  platform: Android
+  url: https://www.mediafire.com/file/eo0fjhjku4o4nvo/Twitter_v4.1.10_%2528Patched_for_Flirb%2529.apk/file
+  source: From Mediafire
+  notes: Android 14 and above require installation via "adb install --bypass-low-target-sdk-block"
+  patched_by: user96_is_online
+- name: Twitter 5.0.3
+  platform: iOS ?? - 9.3.5
+  url: https://mega.nz/file/6JVwhTTa#c2TPhd_IzJcS11QiTdDV0sR-40bRkmpnJbadBhWPBsw
+  source: From MEGA
+  notes: ''
+  patched_by: ''
+- name: Twitter 5.3.4
+  platform: Android
+  url: https://www.mediafire.com/file/bc1rjtjvharvxhz/Twitter_v5.3.4_%2528Patched_for_Flirb%252C_Re-Twitterified%2529.apk/file
+  source: From Mediafire
+  notes: Android 14 and above require installation via "adb install --bypass-low-target-sdk-block"
+  patched_by: user96_is_online
+- name: Twitter 5.34
+  platform: Android 4.0 "Ice Cream Sandwich" and above
+  url: https://mega.nz/file/aVdymTxZ#UDZyZ1JsQk0FQfVX39h5u46iyODoAFFVbvX1Dc3AMMs
+  source: From MEGA
+  notes: Android 14 and above require installation via "adb install --bypass-low-target-sdk-block"
+  patched_by: dskooper
+- name: Twitter 5.7
+  platform: iOS ?? - 9.3.5
+  url: https://mega.nz/file/3R1CyDrY#RzlMAaNN1tv1w9aZWAcLyYdK3QT2fZ_V8JHIh0BHW4c
+  source: From MEGA
+  notes: ''
+  patched_by: ''
+- name: Twitter 6.67
+  platform: iOS (64-bit)
+  url: https://mega.nz/file/bIEg1AhI#Q3vbxjfjJAddj_GMml7bT9l3wJmmG_uX6hNK9WW_XoE
+  source: From MEGA
+  notes: Needs extra steps to get working. Check Discord server for details.
+  patched_by: ''
+- name: Twitter Desktop
+  platform: Windows UWP 8.1 and above
+  url: http://retiled.marmak.net.pl/releases/Apptravaganza!/Twitter%20For%20Desktop%20(Flirb)%20/
+  source: From marmak.net.pl
+  notes: ''
+  patched_by: migbrunluz
+- name: Weet
+  platform: iOS 3.0 - 9.3.5
+  url: https://mega.nz/file/ydsTmDbY#KSzDklXG1vfZm0TyJWuAUH64UJm1OOXfxFcB5nFv8wk
+  source: From MEGA
+  notes: ''
+  patched_by: ''

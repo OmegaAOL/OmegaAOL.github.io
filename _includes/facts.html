@@ -1,0 +1,3 @@
+<table class="facts" cellspacing="0">
+{% for row in include.rows %}<tr><th>{{ row.label }}</th><td>{{ row.text | markdownify | remove: "<p>" | remove: "</p>" | strip }}</td></tr>
+{% endfor %}</table>

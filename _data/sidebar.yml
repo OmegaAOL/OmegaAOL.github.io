@@ -1,0 +1,42 @@
+- heading: Wikipedia
+  links:
+  - title: TI-84 Plus series
+    url: wikipedia.html#ti84
+  - title: GA reviews
+    url: wikipedia.html#reviews
+  - title: Copyediting
+    url: wikipedia.html#copyediting
+  - title: Artwork
+    url: wikipedia.html#artwork
+  - title: Awards
+    url: wikipedia.html#awards
+- heading: My projects
+  links:
+  - title: Skymu
+    url: projects.html#skymu
+  - title: Aeromu
+    url: projects.html#aeromu
+  - title: Cerulean
+    url: projects.html#cerulean
+  - title: Diggbar
+    url: projects.html#diggbar
+  - title: camera101
+    url: projects.html#camera101
+  - title: OpenSSL for 98
+    url: projects.html#openssl
+  - title: Firefox 3 Theme
+    url: projects.html#firefox
+  - title: Android patches
+    url: projects.html#android
+- heading: Elsewhere
+  links:
+  - title: GitHub
+    url: https://github.com/OmegaAOL
+  - title: skymu.app
+    url: https://www.skymu.app
+  - title: Wikipedia
+    url: https://en.wikipedia.org/wiki/User:OmegaAOL
+  - title: r/skymu
+    url: https://www.reddit.com/r/skymu
+  - title: Skymu Discord
+    url: https://discord.com/invite/kKpeKrzWbr

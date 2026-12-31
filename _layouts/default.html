@@ -1,0 +1,57 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html lang="en">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="{{ page.description | escape }}"
+>
+    <title>{{ site.title }} - {{ page.title }}</title>
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <link rel="icon" href="img/logo.png" type="image/png">
+    <link rel="icon" href="logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css" type="text/css">
+  </head>
+  <body>
+    <div id="wrap">
+      <div class="banner">
+        <table cellspacing="0" cellpadding="0">
+          <tr>
+            <td>
+              <a class="plain" href="index.html"
+                ><!--[if IE
+                  ]><img src="img/logo.gif" width="96" height="93" alt="Alpha and Omega logo"><!
+                [endif]--><!--[if !IE]><!--><span class="logo" title="Alpha and Omega logo"></span
+                ><!--<!
+              [endif]--></a>
+            </td>
+            <td>
+              <div class="sitename">{{ site.title }}</div>
+              <div class="sitesub">{{ site.tagline }}</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div class="nav">
+        {% for item in site.data.nav %}{% if item.url == page.name_html %}<strong>{{ item.title }}</strong>{% elsif item.url == page.parent %}<a class="on" href="{{ item.url }}">{{ item.title }}</a>{% else %}<a href="{{ item.url }}">{{ item.title }}</a>{% endif %}
+        {% endfor %}
+      </div>
+      <div class="crumbs">You are here: <a href="index.html">{{ site.title }}</a> &raquo; {% if page.parent %}<a href="{{ page.parent }}">{{ page.parent_title }}</a> &raquo; {% endif %}{{ page.title }}</div>
+      <table class="layout" cellspacing="0">
+        <tr>
+          <td class="left">{% include left.html %}</td>
+          <td class="main">
+{{ content | replace: " />", ">" }}
+          </td>
+          {% unless page.wide %}<td class="right">{% include right.html %}</td>{% endunless %}
+        </tr>
+      </table>
+      <div class="foot">
+        {% for item in site.data.nav %}<a href="{{ item.url }}">{{ item.title }}</a>{% unless forloop.last %} | {% endunless %}{% endfor %}<br>OmegaAOL
+        &middot; Written in HTML 4.01 &middot; Built for Internet Explorer 5.5 and up
+      </div>
+    </div>
+  {% if page.script %}<script type="text/javascript" src="{{ page.script }}"></script>
+{% endif %}</body>
+</html>

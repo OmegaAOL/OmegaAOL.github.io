@@ -1,0 +1,11 @@
+
+<div class="box side"><h2>Menu</h2><div class="in"><ul>
+{% for item in site.data.nav %}{% unless item.url == "more.html" %}<li><a href="{{ item.url }}">{{ item.title }}</a></li>{% endunless %}
+{% endfor %}</ul></div></div>
+<div class="box side"><h2>More pages</h2><div class="in"><ul>
+{% for item in site.data.more %}<li><a href="{{ item.url }}">{{ item.title }}</a></li>
+{% endfor %}</ul></div></div>
+{% for group in site.data.sidebar %}<div class="box side"><h2>{{ group.heading }}</h2><div class="in"><ul>
+{% for item in group.links %}<li><a href="{{ item.url }}">{{ item.title }}</a></li>
+{% endfor %}</ul></div></div>
+{% endfor %}

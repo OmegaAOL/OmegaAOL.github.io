@@ -1,0 +1,16 @@
+title: OmegaAOL
+tagline: Wikipedia, software and retro computing
+kramdown:
+  auto_ids: false
+  smart_quotes: apos,apos,quot,quot
+exclude: [README.md]
+# Posts are published beside the pages, so the relative links keep working.
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      parent: blog.html
+      parent_title: Blog
+      permalink: /post-:year-:month-:day-:title.html

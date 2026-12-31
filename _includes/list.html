@@ -1,0 +1,7 @@
+<div id="tools"></div>
+<div class="scroll"><table class="facts list" id="list" cellspacing="0">
+<thead><tr><th>Name</th><th>Platform</th><th>Download</th><th>{{ include.fourth }}</th><th>Patched by</th></tr></thead>
+<tbody>
+{% assign apps = include.apps | sort_natural: "name" %}{% for app in apps %}<tr><td>{{ app.name | escape }}</td><td>{{ app.platform | escape }}</td><td><a href="{{ app.url | escape }}">{{ app.source }}</a></td><td>{{ app[include.key] | default: "&nbsp;" }}</td><td>{{ app.patched_by | default: "&nbsp;" }}</td></tr>
+{% endfor %}</tbody>
+</table></div>
